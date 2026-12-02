@@ -2,7 +2,7 @@
 
 An end-to-end demand planning project built in **Excel (Power Query)** and **Power BI**: data preparation, ABC/XYZ segmentation, stockout cleaning, weekly forecasting, accuracy measurement (MAPE, bias, forecast value add), event and price analysis, and a mock monthly demand review.
 
-![Forecast accuracy dashboard](images/dashboard.png)
+![Forecast accuracy dashboard](dashboard.png)
 
 ---
 
